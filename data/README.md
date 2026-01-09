@@ -1,4 +1,4 @@
-# Example data for treemapping
+# Example usage data for treemapping
 
 The contents of this directory are example data files for the 
 treemapping project, all in JSON (Javascript Object Notation) format. 
